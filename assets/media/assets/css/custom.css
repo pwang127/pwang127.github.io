@@ -2,3 +2,9 @@
 footer a[href*="creativecommons.org"] {
   display: none !important;
 }
+
+/* Hide profile avatar */
+.avatar-wrapper,
+.avatar {
+  display: none !important;
+}
